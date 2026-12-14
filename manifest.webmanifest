@@ -1,0 +1,10 @@
+
+{
+  "name": "VIGIA — Global Urban Safety",
+  "short_name": "VIGIA",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#07110d",
+  "theme_color": "#07110d",
+  "description": "Global urban safety platform"
+}
